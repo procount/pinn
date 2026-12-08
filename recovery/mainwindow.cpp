@@ -686,7 +686,7 @@ void MainWindow::closeEvent(QCloseEvent *event)
     event->accept();
 }
 
-QString MainWindow::menutext(int index)
+QString MainWindow::menutext(int index, bool translated)
 {
     static const char* menutext_strings[]= {
         QT_TR_NOOP("Main Menu"),
@@ -694,6 +694,8 @@ QString MainWindow::menutext(int index)
         QT_TR_NOOP("Maintenance")
     };
     index %= NUM_TOOLBARS; //Keep it in range
+    if (!translated)
+        return QString::fromLatin1(menutext_strings[index]); //English names are the keys used in cec_keys.json
     return tr(menutext_strings[index]);
 }
 
@@ -1933,7 +1935,7 @@ void MainWindow::on_actionAdvanced_triggered()
 
     if (_menuLabel)
         _menuLabel->setText(menutext(toolbar_index));
-    cec->setMenu( menutext(toolbar_index) );
+    cec->setMenu( menutext(toolbar_index, false) );
 
     if (ug->tabs)
     {
