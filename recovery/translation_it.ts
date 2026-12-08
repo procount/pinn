@@ -76,7 +76,7 @@
     </message>
     <message>
         <source>Sticky default</source>
-        <translation>Etichetta predefinita</translation>
+        <translation>Predefinito fisso</translation>
     </message>
     <message>
         <source>&amp;Up</source>
@@ -85,7 +85,7 @@
     </message>
     <message>
         <source>U</source>
-        <translation>S</translation>
+        <translation>U</translation>
     </message>
     <message>
         <source>&amp;Down</source>
@@ -93,7 +93,7 @@
     </message>
     <message>
         <source>D</source>
-        <translation>G</translation>
+        <translation>D</translation>
     </message>
     <message>
         <source>BOOT</source>
@@ -1681,7 +1681,7 @@ Ti suggeriamo di usare valori superiori a 127.</translation>
     </message>
     <message>
         <source>none</source>
-        <translation>nessuno</translation>
+        <translation>none</translation>
     </message>
     <message>
         <source>0</source>
@@ -1701,7 +1701,7 @@ Ti suggeriamo di usare valori superiori a 127.</translation>
     </message>
     <message>
         <source>windows</source>
-        <translation>finestre</translation>
+        <translation>windows</translation>
     </message>
     <message>
         <source>motif</source>
@@ -1709,7 +1709,7 @@ Ti suggeriamo di usare valori superiori a 127.</translation>
     </message>
     <message>
         <source>platinum</source>
-        <translation>platino</translation>
+        <translation>platinum</translation>
     </message>
     <message>
         <source>WARNING</source>
@@ -1725,7 +1725,7 @@ Vuoi proseguire?</translation>
     </message>
     <message>
         <source>silentbacku&amp;p</source>
-        <translation>Backu&amp;p silenzioso</translation>
+        <translation>silentbacku&amp;p</translation>
     </message>
 </context>
 <context>
@@ -1986,7 +1986,7 @@ or press joystick...</source>
     </message>
     <message>
         <source>    Caps   </source>
-        <translation>    Maiusc   </translation>
+        <translation>  Bloc Maiusc  </translation>
     </message>
     <message>
         <source>    Return   </source>
@@ -2024,8 +2024,8 @@ Screen</source>
     <message>
         <source>Scroll
 Lock</source>
-        <translation>Blocca
-Maiusc</translation>
+        <translation>Bloc
+Scorr</translation>
     </message>
     <message>
         <source>Pause
@@ -2219,6 +2219,11 @@ Verifica la password</translation>
     <message>
         <source>Virtual Keyboard</source>
         <translation>Tastiera virtuale</translation>
+    </message>
+    <message>
+        <source>DELETE</source>
+        <extracomment>The word to type in the box to confirm. Use the same word as in the warning text above; DELETE is always accepted too.</extracomment>
+        <translation>ELIMINA</translation>
     </message>
 </context>
 <context>

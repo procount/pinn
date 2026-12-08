@@ -91,6 +91,9 @@ LanguageDialog::LanguageDialog(const QString &defaultLang, const QString &defaul
         /* Exception for Arabic (Dunno why not displayed) */
         if (langcode.compare("ae", Qt::CaseInsensitive) == 0)
             languagename = "Arabic";
+        /* Exception for Sardinian (not in the Qt 4.8 locale data) */
+        if (langcode.compare("sc", Qt::CaseInsensitive) == 0)
+            languagename = "Sardu";
 
         QString iconfilename = ":/icons/"+langcode+".png";
 
@@ -196,6 +199,11 @@ void LanguageDialog::changeLanguage(const QString &langcode)
     else if (langcode == "cs")
     {
         defaultKeyboardLayout = "cz";
+    }
+    else if (langcode == "sc")
+    {
+        /* Sardinia uses the Italian keyboard layout */
+        defaultKeyboardLayout = "it";
     }
     else
     {

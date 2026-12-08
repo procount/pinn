@@ -37,7 +37,11 @@ dlgInstall::~dlgInstall()
 
 void dlgInstall::on_buttonBox_accepted()
 {
-    if (ui->deleteWord->text().trimmed().toUpper() == "DELETE")
+    QString word = ui->deleteWord->text().trimmed().toUpper();
+    //: The word to type in the box to confirm. Use the same word as in the warning text above; DELETE is always accepted too.
+    QString translatedWord = tr("DELETE").trimmed().toUpper();
+
+    if (word == "DELETE" || word == translatedWord)
         QDialog::accept();
     else {
         QDialog::reject();
