@@ -156,7 +156,7 @@ protected:
     void copyDhcp();
     int updatePinn();
     void on_newVersion();
-    QString menutext(int index);
+    QString menutext(int index, bool translated = true);
     void fullFAT();
     void prepareMetaFiles();
     void startImageDownload();
