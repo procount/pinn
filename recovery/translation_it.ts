@@ -2214,11 +2214,16 @@ Verifica la password</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;WARNING: Some OSes are already installed!&lt;/p&gt;&lt;p&gt;Continuing to install new OSes will delete your previous installation. Consider using the Replace function if you just want to replace one OS &lt;/p&gt;&lt;p&gt;To continue installing, enter &amp;quot;DELETE&amp;quot; in the box below&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ATTENZIONE: Alcuni sistemi operativi sono già installati!&lt;/p&gt;&lt;p&gt;Continuando ad installare nuovi sistemi operativi cancellerà l&apos;installazione precedente. Se vuoi solo sostituire un sistema operativo considera l&apos;uso della funzione &apos;Sostituisci&apos;.&lt;/p&gt;&lt;p&gt;Per continuare l&apos;installazione, inserisci &amp;quot;DELETE&amp;quot; nella casella qui sotto.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;ATTENZIONE: Alcuni sistemi operativi sono già installati!&lt;/p&gt;&lt;p&gt;Continuando ad installare nuovi sistemi operativi cancellerà l&apos;installazione precedente. Se vuoi solo sostituire un sistema operativo considera l&apos;uso della funzione &apos;Sostituisci&apos;.&lt;/p&gt;&lt;p&gt;Per continuare l&apos;installazione, inserisci &amp;quot;ELIMINA&amp;quot; nella casella qui sotto.&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Virtual Keyboard</source>
         <translation>Tastiera virtuale</translation>
+    </message>
+    <message>
+        <source>DELETE</source>
+        <extracomment>The word to type in the box to confirm. Use the same word as in the warning text above; DELETE is always accepted too.</extracomment>
+        <translation>ELIMINA</translation>
     </message>
 </context>
 <context>

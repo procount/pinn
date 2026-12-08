@@ -2134,11 +2134,16 @@ Interrutzione</translation>
     </message>
     <message>
         <source>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;WARNING: Some OSes are already installed!&lt;/p&gt;&lt;p&gt;Continuing to install new OSes will delete your previous installation. Consider using the Replace function if you just want to replace one OS &lt;/p&gt;&lt;p&gt;To continue installing, enter &amp;quot;DELETE&amp;quot; in the box below&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</source>
-        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;DAE CARA: b&apos;at giai sistemas operativos installados!&lt;/p&gt;&lt;p&gt;Si sighis a installare sistemas operativos noos, s&apos;installatzione pretzedente at a èssere iscantzellada. Si cheres sostituire petzi unu sistema operativu, pensa a impreare sa funtzione Sostitui. &lt;/p&gt;&lt;p&gt;Pro sighire, iscrie &amp;quot;DELETE&amp;quot; in sa casella inoghe in bassu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
+        <translation>&lt;html&gt;&lt;head/&gt;&lt;body&gt;&lt;p&gt;DAE CARA: b&apos;at giai sistemas operativos installados!&lt;/p&gt;&lt;p&gt;Si sighis a installare sistemas operativos noos, s&apos;installatzione pretzedente at a èssere iscantzellada. Si cheres sostituire petzi unu sistema operativu, pensa a impreare sa funtzione Sostitui. &lt;/p&gt;&lt;p&gt;Pro sighire, iscrie &amp;quot;ISCANTZELLA&amp;quot; in sa casella inoghe in bassu&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;</translation>
     </message>
     <message>
         <source>Virtual Keyboard</source>
         <translation>Tecladu virtuale</translation>
+    </message>
+    <message>
+        <source>DELETE</source>
+        <extracomment>The word to type in the box to confirm. Use the same word as in the warning text above; DELETE is always accepted too.</extracomment>
+        <translation>ISCANTZELLA</translation>
     </message>
 </context>
 <context>
